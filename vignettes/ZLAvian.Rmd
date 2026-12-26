@@ -37,12 +37,12 @@ syllable.</li>
 
 Other columns in the dataframe are ignored in the analysis. Youngblood (2024) observed that the column duration might alternatively include data on any other numerical measure that estimates the effort involved in producing a note type.
 
-testZLA computes the mean concordance (i.e., Kendall's tau) between note duration and frequency of use within individuals, averages across all individuals in the data set, and compares this to the expectation under the null hypothesis that note duration and frequency of use are unrelated. The null distribution is computed by permutation while constraining for the observed similarity of note repertoires among individuals. This controls for the possibility that individuals in the population learn their repertoires from others. The significance test is one-tailed, so p-values close to 1 suggest evidence for a positive concordances, contrary to ZLA. See Lewis at al. (2023) for the formal computation of the null distribution and Gilman et al. (2023) for discussion. 
+testZLA computes the mean concordance (i.e., Kendall's tau) between note duration and frequency of use within individuals, averages across all individuals in the data set, and compares this to the expectation under the null hypothesis that note duration and frequency of use are unrelated. The null distribution is computed by permutation while constraining for the observed similarity of note repertoires among individuals. This controls for the possibility that individuals in the population learn their repertoires from others. The significance test is one-tailed, so p-values close to 1 suggest evidence for positive concordances, contrary to ZLA. See Lewis et al. (2023) for the formal computation of the null distribution and Gilman et al. (2023) for discussion. 
 
 Users can control the following parameters in testZLA:
 
 <ul>
-<li>minimum: the minimum number of times a note type must appear in the data set to be included in the analysis. All notes types that appear less than this number of times are removed from the sample before analysis. minimium must be a positive integer. The default value is 1. </li>
+<li>minimum: the minimum number of times a note type must appear in the data set to be included in the analysis. All note types that appear less than this number of times are removed from the sample before analysis. minimum must be a positive integer. The default value is 1. </li>
 
 <li>null: the number of permutations used to estimate the null distribution. This must be a positive integer 99 or greater. The default value is 999. </li>
 
@@ -54,9 +54,7 @@ Users can control the following parameters in testZLA:
 </ul>
 
 ```{r, warning = FALSE}
-data(testdata, package = "ZLAvian")
-```
-```{r, include = FALSE}
+data("Java.sparrow.notes", package = "ZLAvian")
 data = Java.sparrow.notes
 ```
 ```{r, warning = FALSE}
@@ -84,7 +82,7 @@ Further information can be extracted from the function:
 
 plotZLA uses the output of testZLA to create a web plot illustrating the concordance between note class duration and frequency of use within individuals in the population. 
 
-Users can control the following parameters in testZLA:
+Users can control the following parameters in plotZLA:
 
 <ul>
 <li>title: a title for the webplot.</li>
@@ -108,6 +106,6 @@ In the figure produced by plotZLA, each point represents a note or phrase type i
 Gilman, R. T., Durrant, C. D., Malpas, L., and Lewis, R. N. (2023) Does Zipf’s law of abbreviation 
 shape birdsong? *bioRxiv* (doi.org/10.1101/2023.12.06.569773).
 
-Lewis, R. N., Kwong, A., Soma, M., de Kort, S. R., Gilman, R. T. (2023) Java sparrow song conforms to Mezerath’s law but not to Zipf’s law of abbreviation. *bioRxiv* (doi.org/10.1101/2023.12.13.571437).
+Lewis, R. N., Kwong, A., Soma, M., de Kort, S. R., Gilman, R. T. (2023) Java sparrow song conforms to Menzerath’s law but not to Zipf’s law of abbreviation. *bioRxiv* (doi.org/10.1101/2023.12.13.571437).
 
 Youngblood, M. (2024) Language-like efficiency and structure in house finch song. *Proceedings of the Royal Society B - Biological Sciences*, **291**:20240250 (doi.org/10.1098/rspb.2024.0250).

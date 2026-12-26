@@ -6,7 +6,7 @@
 This dataset reports the durations and frequencies of use for 22,970 notes in 676 undirected songs produced by 73 Java sparrows (\emph{Padda oryzivora}). Songs were recorded by Masayo Soma and colleagues and notes were assigned to types by Rebecca Lewis (Lewis et al. 2021; Lewis et al. 2023).}
 \usage{data("Java.sparrow.notes")}
 \format{
-  A list with 22,970 observations of the following 3 variables.
+  A data frame with 22,970 observations of the following 3 variables.
   \describe{
     \item{\code{duration}}{duration, in ms, of each note in the dataset}
     \item{\code{note}}{note type to which each note was assigned}

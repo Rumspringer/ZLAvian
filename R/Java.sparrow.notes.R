@@ -7,7 +7,7 @@
 #'
 #' @docType data
 #' @usage data(Java.sparrow.notes)
-#' @format A list of 22970 rows and 3 variables{
+#' @format A data frame of 22970 rows and 3 variables{
 #'  \describe{
 #'    \item{duration}{duration, in ms, of each note in the dataset}
 #'    \item{note}{note type to which note was assigned}

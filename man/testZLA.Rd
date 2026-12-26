@@ -52,7 +52,7 @@ Bates, D., Maechler, M., Bolker, B., Walker, S. (2015).Fitting Linear Mixed-Effe
 
 Gilman, R. T., Durrant, C. D., Malpas, L., and Lewis, R. N. (2023) Does Zipf’s law of abbreviation shape birdsong? \emph{bioRxiv} (doi.org/10.1101/2023.12.06.569773)
 
-Lewis, R. N., Kwong, A., Soma, M., de Kort, S. R., Gilman, R. T. (2023) Java sparrow song conforms to Mezerath’s law but not to Zipf’s law of abbreviation. \emph{bioRxiv} (doi.org/10.1101/2023.12.13.571437)
+Lewis, R. N., Kwong, A., Soma, M., de Kort, S. R., Gilman, R. T. (2023) Java sparrow song conforms to Menzerath’s law but not to Zipf’s law of abbreviation. \emph{bioRxiv} (doi.org/10.1101/2023.12.13.571437)
 }
 \examples{
 #Test for evidence of ZLA in the songs of 73 Java sparrows.
